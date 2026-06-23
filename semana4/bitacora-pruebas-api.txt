@@ -1,8 +1,8 @@
 Bitácora de pruebas de API – Módulo 2 Semana 1 Día 5
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Andres Villanueva
+Fecha: 22/06/2026
+Nombre de la rama: andres_villanueva
 
 Prueba 1: Consultar propuestas
 
@@ -15,7 +15,7 @@ La API muestra la lista de propuestas.
 Resultado observado:
 
 ¿Funcionó?
-Respuesta:
+Respuesta: si 
 
 Prueba 2: Enviar propuesta completa
 
@@ -23,13 +23,13 @@ Ruta:
 POST /api/propuestas
 
 Datos enviados:
-Título:
-Mensaje:
-Categoría:
-Audiencia:
-Tono:
-Llamado a la acción:
-Autor:
+Título:Avisos claros para la comunidad
+Mensaje: Publicar avisos semanales con fuente, fecha y lenguaje claro para prevenir rumores.
+Categoría: prevencion-desinformacion
+Audiencia: comunidad general
+Tono: informativo
+Llamado a la acción: Consulta la información oficial antes de compartir mensajes en grupos comunitarios.
+Autor: Andres Villanueva
 
 Resultado esperado:
 La API guarda la propuesta y responde con mensaje de confirmación.
@@ -37,17 +37,18 @@ La API guarda la propuesta y responde con mensaje de confirmación.
 Resultado observado:
 
 ¿Funcionó?
-Respuesta:
+Respuesta: si 
 
 Prueba 3: Enviar sin título
 
-Resultado esperado:
+Resultado esperado: 
 La API responde que falta el título.
 
-Resultado observado:
+Resultado observado:  
+Falta el título. Toda propuesta debe tener un título claro.
 
 ¿Funcionó?
-Respuesta:
+Respuesta: no 
 
 Prueba 4: Enviar sin mensaje
 
@@ -55,11 +56,13 @@ Resultado esperado:
 La API responde que falta el mensaje.
 
 Resultado observado:
+Falta el mensaje. Toda propuesta debe explicar su propósito comunitario.
 
 ¿Funcionó?
-Respuesta:
+Respuesta: no 
 
 Conclusión:
 ¿Qué prueba te ayudó más a entender el funcionamiento de la API?
 
 Respuesta:
+Diria que todas por que me dieron una perpestiva de todas las cosa 

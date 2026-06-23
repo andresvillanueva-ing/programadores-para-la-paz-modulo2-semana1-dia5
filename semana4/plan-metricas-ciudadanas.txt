@@ -1,8 +1,8 @@
 Plan corto de métricas ciudadanas – Módulo 2 Semana 1 Día 5
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Andres Villanueva
+Fecha: 22/06/2026
+Nombre de la rama: andres_villanueva
 
 Una métrica ciudadana es un dato sencillo que ayuda a hacer seguimiento sin invadir la privacidad.
 
@@ -10,7 +10,7 @@ Una métrica ciudadana es un dato sencillo que ayuda a hacer seguimiento sin inv
 
 Respuesta:
 
-2. Métrica 1:
+2. Métrica 1:  Satisfacción y Calidad de Vida
 Ejemplo: número de propuestas recibidas.
 
 Respuesta:
@@ -24,7 +24,7 @@ Respuesta:
 
 Respuesta:
 
-5. Métrica 2:
+5. Métrica 2: Participación y Transparencia
 Ejemplo: número de propuestas por categoría.
 
 Respuesta:
@@ -33,7 +33,7 @@ Respuesta:
 
 Respuesta:
 
-7. Métrica 3:
+7. Métrica 3:  Servicios y Atención al Cliente
 Ejemplo: número de mensajes que requieren revisión editorial.
 
 Respuesta:
